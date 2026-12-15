@@ -1,2 +1,2 @@
-# student-grade-calculater
-A Python project to calculate student grades
+# Python Projects
+A collection of my Python practice projects.
